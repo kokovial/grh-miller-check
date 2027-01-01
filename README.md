@@ -26,7 +26,7 @@ In November 2026 a Lean proof of the generalized Riemann hypothesis (GRH) for Di
 ## Reproduce
 
 ```
-git clone https://github.com/wevial/grh-miller-check
+git clone https://github.com/kokovial/grh-miller-check
 cd grh-miller-check
 ./reproduce.sh
 ```
